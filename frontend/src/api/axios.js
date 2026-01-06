@@ -1,11 +1,8 @@
 import axios from 'axios';
 
-// כתובת השרת שלנו (Python)
-const BASE_URL = 'http://127.0.0.1:5000';
-
-export default axios.create({
-    baseURL: BASE_URL,
-    headers: {
-        'Content-Type': 'application/json'
-    }
+const instance = axios.create({
+    // הכתובת של השרת שלך ב-Render
+    baseURL: 'https://fittrack-api-q0b4.onrender.com'
 });
+
+export default instance;
